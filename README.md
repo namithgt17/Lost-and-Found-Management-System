@@ -55,7 +55,7 @@ The database consists of two optimized relational tables:
 3. **Run Application:**
    - Launch your local Apache/PHP server and access `http://localhost/lostandfound/`.
 
----
+--- OFF CAMPUS CODE _ CH2SQX
 
 ##  Authors
 
